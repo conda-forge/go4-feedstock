@@ -10,6 +10,8 @@ source:
   sha256: 8ffae21911edb621a95c7a3c4f45320b75cae752f742890352d754bbde3bb03d
   patches:
     - fix_floor.patch
+    # ROOT 6.42 removed snprintf.h; backport of upstream e4bbc962 (in go4 master)
+    - 0001-Do-not-use-snrpintf.h.patch
 
 build:
   number: 4
@@ -27,9 +29,11 @@ requirements:
     - if: linux
       then:
         - libgl-devel
+        - libegl-devel
   host:
     - root_base
-    - qt
+    # go4 master has dropped Qt5; Qt 5.15's qt-webengine is not rebuilt for zstd 1.6 / libcups 2.4
+    - qt6-main
     - python
   run:
     - python
