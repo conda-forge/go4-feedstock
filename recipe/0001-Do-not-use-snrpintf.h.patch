@@ -1,0 +1,27 @@
+From e4bbc9623267e9b58fda6a74f7bceecfb6dd3372 Mon Sep 17 00:00:00 2001
+From: Sergey Linev <S.Linev@gsi.de>
+Date: Fri, 11 Sep 2026 15:44:53 +0200
+Subject: [PATCH] Do not use snrpintf.h
+
+ROOT will delete incluse soon
+---
+ Go4StatusBase/TGo4Status.cxx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Go4StatusBase/TGo4Status.cxx b/Go4StatusBase/TGo4Status.cxx
+index e5ed906b..d28b7e49 100644
+--- a/Go4StatusBase/TGo4Status.cxx
++++ b/Go4StatusBase/TGo4Status.cxx
+@@ -15,8 +15,8 @@
+ 
+ #include <stdarg.h>
+ #include <iostream>
++#include <cstdio>
+ 
+-#include "snprintf.h"
+ #include "TROOT.h"
+ 
+ #include "TGo4Log.h"
+-- 
+2.55.0
+
