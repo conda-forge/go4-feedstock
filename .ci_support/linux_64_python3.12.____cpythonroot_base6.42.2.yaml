@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/amd64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -21,11 +23,11 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 python:
-- 3.14.* *_cp314
+- 3.12.* *_cpython
 qt:
 - '5.15'
 root_base:
-- 6.40.4
+- 6.42.2
 target_platform:
 - linux-64
 zip_keys:

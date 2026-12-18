@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/amd64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -25,7 +27,7 @@ python:
 qt:
 - '5.15'
 root_base:
-- 6.36.14
+- 6.42.2
 target_platform:
 - linux-64
 zip_keys:
